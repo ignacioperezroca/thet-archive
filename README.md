@@ -2,6 +2,11 @@
 
 Curated archive for the mirrored `thet` banner and newsletter families from the Frontend BOLD workspace.
 
+## Quick links
+- [Archive notes](docs/README.md)
+- [Inventory](docs/INVENTORY.md)
+- [Manifest](docs/MANIFEST.md)
+
 ## Included
 
 - `_banners`
